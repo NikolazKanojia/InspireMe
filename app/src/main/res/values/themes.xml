@@ -1,9 +1,13 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.InspireMe" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <style name="Base.Theme.InspireMe"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#FF9A9E</item>
+        <item name="colorSecondary">#FFF6B7</item>
+
     </style>
 
-    <style name="Theme.InspireMe" parent="Base.Theme.InspireMe" />
+    <style name="Theme.InspireMe" parent="Base.Theme.InspireMe"/>
+
 </resources>
